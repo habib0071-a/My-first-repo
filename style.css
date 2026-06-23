@@ -1,0 +1,22 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+div {
+    background-color: antiquewhite;
+    color: rgb(106, 93, 93);
+    padding: 10px;
+    border: 2px solid;
+    margin: 30px;
+    border-radius: 10px;
+    box-shadow: 10px 10px 20px;
+}
+
+h1 {
+    color: darkgreen;
+    
+}
+
+p {
+    margin: 10px;
+}
